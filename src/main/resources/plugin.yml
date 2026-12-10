@@ -1,0 +1,18 @@
+name: ScaleClock
+version: '${version}'
+
+main: spokoplay.pl.scaleClock.ScaleClock
+api-version: '1.21.1'
+authors: Xraysigma
+load: POSTWORLD
+description: Gives admins a special clock that grows or shrinks the player.
+
+commands:
+  scaleclock:
+    description: Gives you the Scale Clock.
+    usage: /scaleclock
+
+permissions:
+  scaleclock.admin:
+    description: Allows getting and using the Scale Clock.
+    default: op
